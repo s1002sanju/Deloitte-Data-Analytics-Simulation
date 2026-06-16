@@ -1,0 +1,9 @@
+Deloitte Data Analytics Job Simulation
+
+Tool Used:
+Tableau
+
+Tasks:
+- Created dashboard
+- Analyzed factory downtime
+- Visualized device breakdown data
